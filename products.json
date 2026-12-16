@@ -1,0 +1,32 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Placeholder Product One",
+    "description": "Short description of the product goes here. Replace with real copy.",
+    "price": 19.99,
+    "currency": "USD",
+    "image": "images/placeholder-1.jpg",
+    "stripePaymentLink": "https://buy.stripe.com/REPLACE_ME_1",
+    "inStock": true
+  },
+  {
+    "id": "prod-002",
+    "name": "Placeholder Product Two",
+    "description": "Short description of the product goes here. Replace with real copy.",
+    "price": 24.99,
+    "currency": "USD",
+    "image": "images/placeholder-2.jpg",
+    "stripePaymentLink": "https://buy.stripe.com/REPLACE_ME_2",
+    "inStock": true
+  },
+  {
+    "id": "prod-003",
+    "name": "Placeholder Product Three",
+    "description": "Short description of the product goes here. Replace with real copy.",
+    "price": 14.99,
+    "currency": "USD",
+    "image": "images/placeholder-3.jpg",
+    "stripePaymentLink": "https://buy.stripe.com/REPLACE_ME_3",
+    "inStock": false
+  }
+]
