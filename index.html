@@ -1,105 +1,130 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <meta name="description" content="[YOUR NAME]'s handmade corner of the web.">
-  <title>[YOUR NAME] ~ home</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site" id="top">
-    <header class="banner">
-      <div class="banner-art" aria-hidden="true"><span class="orb"></span><span class="bubble b1"></span><span class="bubble b2"></span></div>
-      <div class="banner-text">
-        <p class="kicker">✳ welcome to my little patch of the internet ✳</p>
-        <p class="site-name">[YOUR NAME]'s place</p>
-        <p class="tagline">A handmade homepage for wandering around.</p>
-      </div>
-      <span class="banner-stamp" aria-hidden="true">✿ online &amp; growing ✿</span>
-    </header>
+/* store.css — Frutiger Aero / Web 1.0 inspired storefront styling */
 
-    <nav class="top-nav" aria-label="Site sections">
-      <a href="#home">⌂ Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#log">Updates</a><a href="#links">Links</a><a href="#webring">Friends &amp; webring</a>
-    </nav>
+#product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 24px;
+  padding: 24px;
+  background: linear-gradient(180deg, #eaf6ff 0%, #d2ecfb 60%, #bfe3f7 100%);
+  border-radius: 18px;
+}
 
-    <div class="page-columns">
-      <aside class="left-rail" aria-label="Sidebar">
-        <nav class="box" aria-label="Browse this site">
-          <h2 class="box-title">☰ Site directory</h2>
-          <ul class="directory">
-            <li><a href="#home">⌂ Welcome</a></li>
-            <li><a href="#about">✿ About me</a></li>
-            <li><a href="#projects">✧ Projects &amp; interests</a></li>
-            <li><a href="#log">▣ Site updates</a></li>
-            <li><a href="#links">↗ Link collection</a></li>
-            <li><a href="#webring">◎ Webring &amp; friends</a></li>
-          </ul>
-        </nav>
-        <section class="box">
-          <h2 class="box-title green-title">✳ Current status</h2>
-          <div class="box-body small-copy">
-            <p><span class="online-dot" aria-hidden="true"></span> This page is under construction, in the nicest way.</p>
-            <p class="muted">Edit this by hand; it's not a live feed.</p>
-          </div>
-        </section>
-        <section class="box">
-          <h2 class="box-title">☆ Site goodies</h2>
-          <div class="box-body">
-            <div class="badge-wall" aria-label="Decorative site badges"><span class="badge">MADE BY HAND</span><span class="badge badge-green">BEST VIEWED BY YOU</span><span class="badge">WWW ✳ 4EVER</span></div>
-            <button class="old-button" id="accent-toggle" type="button" aria-pressed="false" hidden>Switch to leaf accent</button>
-          </div>
-        </section>
-      </aside>
+.product-card {
+  background: linear-gradient(180deg, #ffffff 0%, #eaf7ff 100%);
+  border: 1px solid #bcdff2;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 10px rgba(0, 80, 140, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  display: flex;
+  flex-direction: column;
+}
 
-      <main id="main" class="main-column">
-        <section class="box" id="home" aria-labelledby="home-heading">
-          <h2 class="box-title">⌂ Welcome to my homepage</h2>
-          <div class="welcome-art" aria-hidden="true"><span class="art-sun"></span><span class="art-cloud"></span><span class="art-hill"></span></div>
-          <div class="box-body welcome-copy">
-            <h1 id="home-heading">Hi, I'm [YOUR NAME]!</h1>
-            <p>Welcome to my little corner of the web. Make yourself at home, click around, and maybe leave with a new favorite link.</p>
-            <p class="welcome-callout">✿ This site is a work in progress. That's part of the fun!</p>
-          </div>
-        </section>
-        <section class="box" id="about" aria-labelledby="about-heading">
-          <h2 class="box-title green-title" id="about-heading">✿ About the webmaster</h2>
-          <div class="box-body"><p>[ABOUT ME]</p><p class="muted">Replace this note with whatever you'd like visitors to know about you.</p></div>
-        </section>
-        <section class="box" id="projects" aria-labelledby="projects-heading">
-          <h2 class="box-title" id="projects-heading">✧ Projects &amp; interests</h2>
-          <div class="box-body"><p>Some little things in my world:</p>
-            <div class="project-list">
-              <article><span class="list-icon" aria-hidden="true">01</span><div><h3>[PROJECT 01]</h3><p>[SHORT PROJECT DESCRIPTION]</p></div></article>
-              <article><span class="list-icon" aria-hidden="true">02</span><div><h3>[INTEREST 01]</h3><p>[SHORT INTEREST DESCRIPTION]</p></div></article>
-              <article><span class="list-icon" aria-hidden="true">03</span><div><h3>[PROJECT 02]</h3><p>[SHORT PROJECT DESCRIPTION]</p></div></article>
-            </div>
-          </div>
-        </section>
-        <section class="box" id="log" aria-labelledby="log-heading">
-          <h2 class="box-title green-title" id="log-heading">▣ Site updates</h2>
-          <div class="box-body"><p class="muted">New notes go at the top. Copy a row to add more.</p><ol class="log-list"><li><time>[DATE]</time><span>[YOUR FIRST UPDATE]</span></li><li><time>[DATE]</time><span>[ANOTHER SMALL UPDATE]</span></li></ol></div>
-        </section>
-        <section class="box" id="links" aria-labelledby="links-heading">
-          <h2 class="box-title" id="links-heading">↗ Cool places on the web</h2>
-          <div class="box-body"><p>[YOUR LINKS]</p><div class="button-wall" id="link-list"><span class="empty-note">✳ Your favorite places will appear here.</span></div><p class="muted">Add real destinations to the LINKS list in script.js.</p></div>
-        </section>
-        <section class="box" id="webring" aria-labelledby="webring-heading">
-          <h2 class="box-title green-title" id="webring-heading">◎ Webring &amp; friends</h2>
-          <div class="box-body"><p><strong id="ring-name">[WEBRING NAME]</strong></p><p id="ring-status" role="status">No ring connected yet. Add real members and your own site URL in script.js to turn these controls on.</p><div class="ring-controls" aria-label="Webring navigation"><button id="ring-prev" type="button" disabled>← Previous</button><button id="ring-random" type="button" disabled>✳ Random</button><button id="ring-next" type="button" disabled>Next →</button></div><h3>Friends' homepages</h3><ul class="friends-list" id="friend-list"><li class="empty-note">Friends' links will appear here when you add them.</li></ul><p class="muted">Friends are separate from ring membership. No ring is connected by default.</p></div>
-        </section>
-      </main>
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 8px 18px rgba(0, 80, 140, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
 
-      <aside class="right-rail" aria-label="Extras">
-        <section class="box"><h2 class="box-title green-title">✉ Say hello</h2><div class="box-body small-copy"><p>Want to send a note? Add your real email and a <code>mailto:</code> link here.</p><p><strong>[YOUR EMAIL]</strong></p></div></section>
-        <section class="box"><h2 class="box-title">✦ Around here</h2><div class="box-body small-copy"><p>Welcome, internet traveler! This is a personal site: a place for small updates, favorite links, and things worth keeping.</p><div class="divider">~ ✿ ~</div><p class="muted">No tracking, no imaginary visitor counter, just a page.</p></div></section>
-        <section class="box"><h2 class="box-title green-title">◎ Friends' sites</h2><div class="box-body small-copy"><p>Visit the <a href="#webring">webring &amp; friends</a> box to find real sites after I add them.</p></div></section>
-      </aside>
-    </div>
-    <footer class="footer"><span>✳ [YOUR NAME] · made a little at a time</span><a href="#top">↑ Back to top</a></footer>
-  </div>
-</body>
-</html>
+.product-card__image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #f0faff;
+  border-bottom: 1px solid #bcdff2;
+}
+
+.product-card__body {
+  padding: 14px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.product-card__title {
+  margin: 0;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-size: 1.05rem;
+  color: #084b74;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.product-card__description {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #35657d;
+  flex: 1;
+}
+
+.product-card__price {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #0a6e3b;
+}
+
+.product-card__buy-button {
+  display: inline-block;
+  text-align: center;
+  padding: 10px 14px;
+  margin-top: 6px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-weight: bold;
+  color: #ffffff;
+  background: linear-gradient(180deg, #5ec6ff 0%, #1f8de0 55%, #0f6bb8 100%);
+  box-shadow:
+    0 3px 6px rgba(0, 60, 110, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  border: 1px solid #0d5f9e;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.product-card__buy-button:hover {
+  filter: brightness(1.08);
+  transform: scale(1.03);
+}
+
+.product-card__buy-button:active {
+  transform: scale(0.98);
+}
+
+.product-card__buy-button--disabled {
+  background: linear-gradient(180deg, #d9d9d9 0%, #b6b6b6 100%);
+  border-color: #999999;
+  color: #666666;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.product-card__buy-button--disabled:hover {
+  filter: none;
+  transform: none;
+}
+
+.store-loading,
+.store-empty,
+.store-error {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #0a6e3b;
+  padding: 40px 0;
+}
+
+.store-error {
+  color: #b00020;
+}
+
+@media (max-width: 480px) {
+  #product-grid {
+    grid-template-columns: 1fr;
+    padding: 12px;
+    gap: 16px;
+  }
+}
